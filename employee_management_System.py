@@ -1,3 +1,6 @@
+import utils.http_session
+import utils.transport
+import utils.session
 class Employee:
     def __init__(self, name, phone, ssn, email, salary):
         self.name = name
